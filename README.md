@@ -159,18 +159,3 @@ Python dependencies, window/notification icon, heart image, and welcome page.
 Settings and local collections remain in `%APPDATA%\BIG LYRICS`. MIDI playback
 with a selected SoundFont requires the native FluidSynth runtime DLL on the
 target computer; MIDI without a SoundFont uses the Windows system synthesizer.
-
-Run the tests with:
-
-```powershell
-python -m unittest discover -s tests -v
-```
-
-The audio playback tests use mocked output backends; testing FluidSynth MIDI
-requires the native runtime DLL in addition to the Python package.
-
-Official references: [Spotify PKCE](https://developer.spotify.com/documentation/web-api/tutorials/code-pkce-flow),
-[playback state](https://developer.spotify.com/documentation/web-api/reference/get-information-about-the-users-current-playback),
-[scopes](https://developer.spotify.com/documentation/web-api/concepts/scopes),
-[quota modes](https://developer.spotify.com/documentation/web-api/concepts/quota-modes),
-and [LRCLIB API docs](https://lrclib.net/docs).
